@@ -3,10 +3,9 @@ State extraction is one of the key elements of webmate, as many jobs require sta
 ## Usage
 To configure the state extraction to your liking, simply create a new BrowserSessionStateExtractionConfig and pass it to the extraction command.
 
-`BrowserSessionStateExtractionConfig config = new BrowserSessionStateExtractionConfig(null, 1000,2000,
-                    new com.testfabrik.webmate.javasdk.CommonUtils.Dimension(1920,1080),5000,true, new BrowserSessionScreenshotExtractionConfig(false),
-                    new BrowserSessionWarmUpConfig(2000,3000,20));
-browserSession.createState("My State", config);`
+`BrowserSessionStateExtractionConfig config = new BrowserSessionStateExtractionConfig(); //sets all entries to null , i.e use webmate default values. 
+config.setExtractionDelay(1000) //set extraction delay to 1 second
+browserSession.createState("My State", config); //use the config in state extraction`
 
 ## Configuration
 
