@@ -23,3 +23,22 @@ The following Tables list all available configuration variables, their effect an
 |extractDomStateData| wether DOM data should be extracted or not. | true |
 |screenShotConfig| The configuration for the screenshot extraction. See ScreenShotConfig Table for details| Do not take screenshots |
 |warmUpConfig| The configuration for the warmup. See WarmUpConfig Table for Details. | Do not warm up |
+
+### ScreenshotConfig
+Similar to the BrowserSessionStateConfig, if a config variable is set to null, webmate will use its default values. Additionally if **any** ScreenshotConfig Object is set in the BrowserSessionStateExtractionConfig, webmate will take a screenshot during extraction. 
+
+| Variable | Effect | Default |
+| --- | --- | ---|
+|fullpage| If set to true, webmate will try to capture the whole webpage on one screenshot. If set to false, webmate will only capture the current viewport| true |
+|hideFixedElements| If set to true, webmate will try to hide elements with a fixed position during the capture of a full page screenshot. This is done so that the fixed elements appear only once on large websites and not repeatedly on a full page screenshot | true |
+
+### WarmUpConfig
+As with the other configs, setting a value to null will prompt webmate to use the default values. Additionally setting **any** warmupConfig in the BrowserSessionStateExtractionConfig will trigger the warmup before a state extraction. For more details, see
+
+| Variable | Effect | Default |
+| --- | --- | ---|
+| pageWarmUpScrollBy How far down the browser should scroll with each scroll command. Unit in pixels| true |
+|hideFixedElements| If set to true, webmate will try to hide elements with a fixed position during the capture of a full page screenshot. This is done so that the fixed elements appear only once on large websites and not repeatedly on a full page screenshot | true |
+
+
+
