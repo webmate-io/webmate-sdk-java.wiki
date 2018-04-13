@@ -15,7 +15,7 @@ The following Tables list all available configuration variables, their effect an
 
 | Variable | Effect | Default |
 | --- | --- | ---|
-|stateId| Persist the state using this id. | Randomly generated id. |
+|stateId| Persist the state using this id. | Randomly generated id |
 |extractionDelay| The delay before state extraction is triggered. | 10000 (10 seconds) |
 |extractionCooldown| The delay after state extraction is finished. | 20000 (20 seconds) |
 |optViewportDimension| The dimensions the viewport should be resized to. | Do not modify viewport dimensions|
