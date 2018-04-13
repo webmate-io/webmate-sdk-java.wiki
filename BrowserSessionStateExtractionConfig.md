@@ -15,7 +15,7 @@ The following Tables list all available configuration variables, their effect an
 
 | Variable | Effect | Default |
 | --- | --- | ---|
-|stateId| The Session Id the state should belong to. If set to null, the state will be added to the currently active session| null |
+|stateId| Persist the state using this id. | Randomly generated id. |
 |extractionDelay| The delay before state extraction is triggered. | 10000 (10 seconds) |
 |extractionCooldown| The delay after state extraction is finished. | 20000 (20 seconds) |
 |optViewportDimension| The dimensions the viewport should be resized to. | Do not modify viewport dimensions|
