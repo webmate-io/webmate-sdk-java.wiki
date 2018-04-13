@@ -10,16 +10,17 @@ browserSession.createState("My State", config);`
 
 ## Configuration
 
-The following Tables list all available coniguration variables, their effect and their default value
+The following Tables list all available configuration variables, their effect and their default value. If a variable is set to null, the webmate default value will be choosen instead. 
+
+### BrowserSessionStateExtractionConfig
 
 | Variable | Effect | Default |
 | --- | --- | ---|
-|stateId| The Session Id the state should belong to.
-|extractionDelay| The delay before state extraction is triggered.
-|extractionCooldown| The delay after state extraction is finished.
-|optViewportDimension| The dimensions the viewport should be resized to.
-|maxAdditionWaitingTimeForStateExtraction| How much additional time the state extraction should get, after the projected end time is reached.
-|extractDomStateData| wether DOM data should be extracted or not.
-|screenShotConfig| The configuration for the screenshot extraction. If set to null, the default behaviour is chosen (Take no screenshot)
-|warmUpConfig| The configuration for the warmup. If set to null, the default behaviour is chosen (Do not warm up)
-***
+|stateId| The Session Id the state should belong to. If set to null, the state will be added to the currently active session| null |
+|extractionDelay| The delay before state extraction is triggered. | 10 seconds |
+|extractionCooldown| The delay after state extraction is finished. | 20 seconds |
+|optViewportDimension| The dimensions the viewport should be resized to. | Do not modify viewport dimensions|
+|maxAdditionWaitingTimeForStateExtraction| How much additional time the state extraction should get, after the projected end time is reached and the extraction isn't finished yet. | 120 seconds
+|extractDomStateData| wether DOM data should be extracted or not. | true |
+|screenShotConfig| The configuration for the screenshot extraction. See ScreenShotConfig Table for details| Do not take screenshots |
+|warmUpConfig| The configuration for the warmup. See WarmUpConfig Table for Details. | Do not warm up |
