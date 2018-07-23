@@ -29,7 +29,7 @@ Similar to the BrowserSessionStateConfig, if a config variable is set to null, w
 
 | Variable | Effect | Default |
 | --- | --- | ---|
-|fullpage| If set to true, webmate will scroll down all the way to capture the whole length of the webpage on one screenshot. If set to false, webmate will only capture the current viewport. Caution: If the webpage is wider than the viewport, parts will still be cut off. | true |
+|fullpage| If set to true, webmate will scroll down all the way to capture the whole length of the webpage on one screenshot. If set to false, webmate will only capture the current viewport. ***Caution: If the webpage is wider than the viewport, parts will still be cut off!*** | true |
 |hideFixedElements| If set to true, webmate will try to hide elements with a fixed position during the capture of a full page screenshot. This is done so that the fixed elements appear only once on large websites and not repeatedly on a full page screenshot | true |
 
 ### WarmUpConfig
